@@ -4,4 +4,10 @@ Biyoloji 9. sınıf, BİY.9.1.7 için etkileşimli deney: süt, patates ve yumur
 
 **Deneyi aç:** https://ahmetfurkan-stack.github.io/besin-ayraclari-deneyi/
 
-Bu repo yalnızca deneyin derlenmiş, oynanabilir halini tutar. Deney geliştirilmeye devam ediyor; bu son hali değil.
+## Katalaz Deneyi
+
+Biyoloji 9. sınıf, BİY.9.1.8 için etkileşimli deney: karaciğerdeki katalaz enziminin hızını sıcaklık, pH ve yüzey alanıyla değiştir; pH'ı asit ve baz damlatarak kendin ayarla, pepsinle karşılaştır.
+
+**Deneyi aç:** https://ahmetfurkan-stack.github.io/besin-ayraclari-deneyi/katalaz/
+
+Bu repo yalnızca deneylerin derlenmiş, oynanabilir hallerini tutar. Deneyler geliştirilmeye devam ediyor; bunlar son halleri değil.
