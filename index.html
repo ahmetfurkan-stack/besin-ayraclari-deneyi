@@ -1,20 +1,46 @@
 <!doctype html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <!-- Light colours only: a browser's forced dark mode must not repaint the notebook page. -->
-    <meta name="color-scheme" content="only light" />
-    <link rel="icon" href="data:," />
-    <title>Besin Ayraçları Deneyi</title>
-    <style>html,body{overscroll-behavior:none}html{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light only}body{margin:0}#root{height:100dvh}</style>
-    <script type="module" crossorigin src="./assets/index-LCbIBfkw.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
-    <link rel="modulepreload" crossorigin href="./assets/vendor-CbdSFqOy.js">
-    <link rel="modulepreload" crossorigin href="./assets/kit-BVhTeQp0.js">
-    <link rel="stylesheet" crossorigin href="./assets/kit-CMnsEAVk.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biyoloji 9 Deneyleri</title>
+<style>
+  :root { --bg:#f6f4ee; --fg:#1d2a2e; --muted:#5b6a6e; --card:#fffdf8; --line:#d9d4c7; --accent:#1f6f6b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141b1d; --fg:#e8efef; --muted:#9db0b3; --card:#1c2629; --line:#2f3d41; --accent:#6fd0c8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:40px max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left)); }
+  h1 { font-size:1.7rem; margin:0 0 4px; text-wrap:balance; }
+  p.lead { margin:0 0 28px; color:var(--muted); }
+  .grid { display:grid; gap:16px; }
+  a.card { display:block; padding:20px; border:1px solid var(--line); border-radius:14px; background:var(--card); color:inherit; text-decoration:none; }
+  a.card:hover, a.card:focus-visible { border-color:var(--accent); outline:2px solid var(--accent); outline-offset:2px; }
+  .code { font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+  h2 { margin:4px 0 6px; font-size:1.25rem; }
+  .card p { margin:0 0 12px; color:var(--muted); }
+  .go { font-weight:600; color:var(--accent); }
+  footer { margin-top:28px; font-size:.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Biyoloji 9 Deneyleri</h1>
+  <p class="lead">Telefonda ya da bilgisayarda açılan, dokunarak yapılan iki etkileşimli deney.</p>
+  <div class="grid">
+    <a class="card" href="./besin/">
+      <div class="code">BİY.9.1.7</div>
+      <h2>Besin Ayraçları Deneyi</h2>
+      <p>Süt, patates ve yumurtayı Lugol, Benedict, Biüret ve Sudan ayraçlarıyla incele. Renkleri ayraç tablosuyla eşleştirip hangi besinde karbonhidrat, protein ve lipit olduğunu bul.</p>
+      <span class="go">Deneyi aç →</span>
+    </a>
+    <a class="card" href="./katalaz/">
+      <div class="code">BİY.9.1.8</div>
+      <h2>Katalaz Deneyi</h2>
+      <p>Karaciğerdeki katalaz enziminin hızını sıcaklık, pH ve yüzey alanıyla değiştir; asit ve baz damlatarak pH'ı kendin ayarla.</p>
+      <span class="go">Deneyi aç →</span>
+    </a>
+  </div>
+  <footer>Deneyler geliştirilmeye devam ediyor; bunlar son halleri değil.</footer>
+</main>
+</body>
 </html>
