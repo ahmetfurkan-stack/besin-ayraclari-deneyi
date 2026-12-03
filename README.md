@@ -8,6 +8,7 @@
 - **Kaptaki Sıvı: Basınç, Kuvvet ve Ağırlık** (FİZ.9.3.2): https://ahmetfurkan-stack.github.io/besin-ayraclari-deneyi/sivilar/
 - **Bileşik Kaplar ve U Borusu** (FİZ.9.3.2): https://ahmetfurkan-stack.github.io/besin-ayraclari-deneyi/birlesik-kaplar/
 - **Su Cenderesi ve Pascal Yasası** (FİZ.9.3.2): https://ahmetfurkan-stack.github.io/besin-ayraclari-deneyi/hidrolik-pres/
+- **Hidrolik Atölye: Günlük Hayatta Hidrolik Sistemler** (FİZ.9.3.3): https://ahmetfurkan-stack.github.io/besin-ayraclari-deneyi/hidrolik-atolye/
 
 ## Biyoloji 9
 
